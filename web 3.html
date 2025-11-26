@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #fafafa;
+        color: #333;
+    }
+
+    /* HEADER MENU */
+    .navbar {
+        width: 100%;
+        padding: 18px 30px;
+        background: white;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 50;
+    }
+
+    .navbar .logo {
+        font-weight: 600;
+        color: #c65f7d;
+        font-size: 20px;
+    }
+
+    .navbar a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #333;
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+        background: #e3e8ef;
+        padding: 60px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .hero-text {
+        max-width: 420px;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+        margin-bottom: 10px;
+        color: #2c2c2c;
+    }
+
+    .hero-text p {
+        line-height: 1.6;
+        opacity: .8;
+    }
+
+    .hero-img img {
+        width: 260px;
+        border-radius: 8px;
+    }
+
+    /* SECTION WRAPPER */
+    .section {
+        max-width: 900px;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    .section h2 {
+        text-align: center;
+        font-family: 'Great Vibes', cursive;
+        font-size: 40px;
+        color: #c65f7d;
+        margin-bottom: 20px;
+    }
+
+    video, iframe, img {
+        width: 100%;
+        border-radius: 12px;
+        margin-top: 10px;
+    }
+
+    .btn {
+        display: block;
+        margin: 30px auto;
+        text-align: center;
+        width: 80%;
+        background: #c65f7d;
+        padding: 14px;
+        border-radius: 10px;
+        color: white;
+        font-size: 18px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #a84f69;
+    }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">WebNikah</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#foto">Foto</a>
+        <a href="#video">Video</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="#kontak">Kontak</a>
+    </div>
+</div>
+
+<!-- HERO SECTION -->
+<div class="hero" id="home">
+    <div class="hero-text">
+        <h1>Undangan kepada group member ngawi</h1>
+        <p>Tempatnya member group ngawi kumpul.</p>
+    </div>
+
+    <div class="hero-img">
+        <!-- Gambar pasangan bisa diganti -->
+        <img src="Amba.jpg" alt="Pengantin">
+    </div>
+</div>
+
+<!-- SECTION FOTO -->
+<div class="section" id="foto">
+    <h2>Foto Pasangan</h2>
+    <img src="Rusdi.jpg" alt="Foto Pasangan">
+</div>
+
+<!-- SECTION VIDEO -->
+<div class="section" id="video">
+    <h2>Video Sambutan</h2>
+    <video controls autoplay muted loop>
+    <source src="mas rusdi.mp4" type="video/mp4">
+</video>
+</div>
+
+<!-- SECTION MAP -->
+<div class="section" id="lokasi">
+    <h2>Lokasi Acara</h2>
+    <iframe src="https://maps.google.com/maps?q=-2.591111,140.635833&z=17&output=embed"></iframe>
+</div>
+
+<!-- BUTTON KONTAK -->
+<a class="btn" id="kontak" href="https://wa.me/6282324995646?text=Halo%20saya%20konfirmasi%20akan%20hadir">Konfirmasi Kehadiran</a>
+
+<!-- BACKSOUND PLAY ON CLICK -->
+<audio id="bgm" loop>
+    <source src="wirangtess.mp3" type="audi
+<script>
+    document.addEventListener('click', () => {
+        document.getElementById('bgm').play();
+    }, { once: true });
+</script>
+
+</body>
+</html>
